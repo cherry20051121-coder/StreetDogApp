@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout style="@style/Page">
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/gallery"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView android:id="@+id/name" style="@style/TextTitle" />
+                <TextView android:id="@+id/code" style="@style/TextCaption" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/qr"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:contentDescription="項圈牌 QR Code" />
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Card"
+            app:cardBackgroundColor="@color/brand_light"
+            app:strokeWidth="0dp">
+
+            <TextView
+                style="@style/TextBody"
+                android:padding="12dp"
+                android:text="這隻狗有人管。出事找得到人，不必變成抓狗。"
+                android:textStyle="bold" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView style="@style/TextSection" android:text="健康" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView style="@style/TextBody" android:layout_width="110dp" android:text="結紮" />
+            <TextView android:id="@+id/neuter" style="@style/TextBody" android:layout_width="0dp" android:layout_weight="1" android:textStyle="bold" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:orientation="horizontal">
+            <TextView style="@style/TextBody" android:layout_width="110dp" android:text="最後打疫苗" />
+            <TextView android:id="@+id/vaccine" style="@style/TextBody" android:layout_width="0dp" android:layout_weight="1" android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView style="@style/TextSection" android:text="性情" />
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/tags"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="負責的照顧者" />
+        <TextView android:id="@+id/caretaker" style="@style/TextBody" android:textStyle="bold" />
+        <TextView android:id="@+id/stats" style="@style/TextCaption" />
+        <TextView style="@style/TextCaption" android:text="為了保護照顧者，這裡不顯示姓名與電話。" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/contact"
+            style="@style/BigButton"
+            android:text="站內聯絡照顧者（匿名）" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/report"
+            style="@style/OutlineButton"
+            android:text="回報這隻狗的狀況" />
+    </LinearLayout>
+</ScrollView>

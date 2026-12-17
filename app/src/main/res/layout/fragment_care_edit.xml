@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout style="@style/Page">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:id="@+id/photo" android:layout_width="72dp" android:layout_height="72dp" android:layout_marginEnd="12dp" android:contentDescription="犬隻照片" />
+            <TextView android:id="@+id/title" style="@style/TextTitle" android:layout_width="0dp" android:layout_weight="1" />
+        </LinearLayout>
+
+        <TextView style="@style/TextSection" android:text="用講的記下來（台語也可以）" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/record" style="@style/OutlineButton" android:layout_marginTop="0dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/play" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="▶ 聽聽看" android:visibility="gone" />
+
+        <TextView style="@style/TextSection" android:text="要吃什麼藥" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/medChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="藥放在哪" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/placeChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="怎麼餵" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/feedChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="不能跟誰一起放飯" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/tabooDogChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="相處要注意" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/tabooNoteChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="個性（居民看得到）" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/tagChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="結紮" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/neuterChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="打針" />
+        <TextView android:id="@+id/vaccineLast" style="@style/TextCaption" />
+        <com.google.android.material.checkbox.MaterialCheckBox android:id="@+id/vaccineNow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="今天剛打完" android:textSize="16sp" />
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/save" style="@style/BigButton" android:text="記好了" />
+    </LinearLayout>
+</ScrollView>

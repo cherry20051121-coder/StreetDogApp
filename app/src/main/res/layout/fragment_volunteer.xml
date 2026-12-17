@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/loginPanel"
+            style="@style/Page">
+
+            <TextView style="@style/TextTitle" android:layout_marginTop="40dp" android:gravity="center" android:text="把你記得的事，留下來" />
+            <TextView style="@style/TextBody" android:layout_marginTop="8dp" android:gravity="center" android:text="不用註冊，不用打字，不用填數字。" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/lineLogin"
+                style="@style/BigButton"
+                android:layout_marginTop="36dp"
+                android:minHeight="68dp"
+                android:text="用 LINE 登入"
+                android:textSize="22sp"
+                app:backgroundTint="@color/line_green" />
+
+            <TextView style="@style/TextCaption" android:layout_marginTop="10dp" android:gravity="center" android:text="原型展示版：以示範帳號模擬 LINE 登入" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/homePanel"
+            style="@style/Page"
+            android:visibility="gone">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <TextView android:id="@+id/who" style="@style/TextTitle" android:layout_width="0dp" android:layout_weight="1" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/logout" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="登出" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/requests" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/addDog" style="@style/BigButton" android:minHeight="68dp" android:text="新增一隻狗（拍照＋講話）" app:backgroundTint="@color/tag" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/inbox" style="@style/OutlineButton" />
+
+            <TextView style="@style/TextSection" android:text="我的餵食點" />
+            <TextView android:id="@+id/noPoints" style="@style/TextCaption" android:text="你目前是代班人，沒有主要負責的餵食點。" android:visibility="gone" />
+            <LinearLayout android:id="@+id/points" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        </LinearLayout>
+    </FrameLayout>
+</ScrollView>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout style="@style/Page">
+
+        <TextView style="@style/TextTitle" android:text="拍三張，點一點就好" />
+
+        <TextView style="@style/TextSection" android:text="1　拍照（正面、左邊、右邊）" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <ImageView android:id="@+id/shot1" android:layout_width="0dp" android:layout_height="104dp" android:layout_marginEnd="6dp" android:layout_weight="1" android:background="@color/brand_light" android:padding="30dp" android:scaleType="centerCrop" android:src="@android:drawable/ic_menu_camera" android:contentDescription="拍正面" />
+            <ImageView android:id="@+id/shot2" android:layout_width="0dp" android:layout_height="104dp" android:layout_marginEnd="6dp" android:layout_weight="1" android:background="@color/brand_light" android:padding="30dp" android:scaleType="centerCrop" android:src="@android:drawable/ic_menu_camera" android:contentDescription="拍左邊" />
+            <ImageView android:id="@+id/shot3" android:layout_width="0dp" android:layout_height="104dp" android:layout_weight="1" android:background="@color/brand_light" android:padding="30dp" android:scaleType="centerCrop" android:src="@android:drawable/ic_menu_camera" android:contentDescription="拍右邊" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/demoPhotos" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="上台展示：用插畫代替照片" />
+
+        <TextView style="@style/TextSection" android:text="2　在哪個點" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/pointChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="3　毛色" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/coatChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="4　叫牠什麼" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/nameChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="5　結紮了嗎" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/neuterChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="6　打針" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/vaccineChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="7　牠的個性（可複選）" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/tagChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView style="@style/TextSection" android:text="8　用講的（台語也可以）" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/record" style="@style/OutlineButton" android:layout_marginTop="0dp" android:text="● 按一下，講牠的事情" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/play" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="▶ 聽聽看" android:visibility="gone" />
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/save" style="@style/BigButton" android:text="完成建檔" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/formPanel"
+            style="@style/Page">
+
+            <TextView style="@style/TextTitle" android:text="不用當壞人，也不用忍耐" />
+            <TextView style="@style/TextCaption" android:text="不必註冊。系統沒有欄位可以記錄你是誰。" />
+
+            <TextView style="@style/TextSection" android:text="1　發生在哪一區" />
+            <com.google.android.material.chip.ChipGroup android:id="@+id/pointChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView style="@style/TextSection" android:text="2　是哪一隻（可不選）" />
+            <com.google.android.material.chip.ChipGroup android:id="@+id/dogChips" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView style="@style/TextSection" android:text="3　狀況等級" />
+            <RadioGroup android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RadioButton android:id="@+id/level1" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:textSize="16sp" />
+                <RadioButton android:id="@+id/level2" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:textSize="16sp" />
+                <RadioButton android:id="@+id/level3" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:textSize="16sp" />
+            </RadioGroup>
+
+            <TextView style="@style/TextSection" android:text="4　補充（可不填）" />
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="請不要寫自己或別人的姓名">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/description"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textMultiLine"
+                    android:minLines="2" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <ImageView
+                android:id="@+id/photoPreview"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:layout_marginTop="8dp"
+                android:contentDescription="回報照片"
+                android:scaleType="centerCrop"
+                android:visibility="gone" />
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/takePhoto" style="@style/OutlineButton" android:text="拍張照片（可不拍）" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/next" style="@style/BigButton" android:text="下一步：確認會送給誰" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/confirmPanel"
+            style="@style/Page"
+            android:visibility="gone">
+
+            <TextView style="@style/TextTitle" android:text="送出前，先看清楚" />
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/ruleCard" style="@style/Card" app:strokeWidth="0dp">
+                <TextView android:id="@+id/rule" style="@style/TextBody" android:padding="14dp" android:textSize="18sp" android:textStyle="bold" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView style="@style/TextBody" android:layout_marginTop="12dp" android:text="只有「攻擊」等級會同步主管機關。照顧者 72 小時內沒有回應，會自動通知里長。" />
+
+            <TextView style="@style/TextSection" android:text="你的回報內容" />
+            <TextView android:id="@+id/summary" style="@style/TextBody" />
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/submit" style="@style/BigButton" android:text="確認匿名送出" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/edit" style="@style/OutlineButton" android:text="返回修改" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/donePanel"
+            style="@style/Page"
+            android:visibility="gone">
+
+            <TextView style="@style/TextTitle" android:text="已送達" />
+            <TextView style="@style/TextBody" android:layout_marginTop="8dp" android:text="請記下這組代碼，72 小時內可以查到照顧者的回應。App 不會保存它，代碼遺失就查不到了。" />
+
+            <TextView
+                android:id="@+id/accessCode"
+                style="@style/TextTitle"
+                android:layout_marginTop="20dp"
+                android:gravity="center"
+                android:letterSpacing="0.12"
+                android:textColor="@color/tag"
+                android:textIsSelectable="true"
+                android:textSize="36sp" />
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/copy" style="@style/OutlineButton" android:text="複製代碼" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/goQuery" style="@style/BigButton" android:text="查看回應狀態" />
+        </LinearLayout>
+    </FrameLayout>
+</ScrollView>

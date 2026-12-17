@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout style="@style/Page">
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="輸入項圈牌編號，例如 CY-A-01">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/codeInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapCharacters"
+                android:singleLine="true" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/search"
+                style="@style/BigButton"
+                android:layout_width="0dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="查編號" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/scan"
+                style="@style/OutlineButton"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:text="掃 QR Code" />
+        </LinearLayout>
+
+        <TextView style="@style/TextSection" android:text="沒有項圈？用毛色和照片比對" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/coatFilter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:selectionRequired="true" />
+
+        <TextView
+            android:id="@+id/empty"
+            style="@style/TextBody"
+            android:layout_marginTop="16dp"
+            android:text="這個毛色目前沒有列管的狗。"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/dogList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

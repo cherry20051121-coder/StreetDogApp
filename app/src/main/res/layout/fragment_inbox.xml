@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout style="@style/Page">
+
+        <TextView style="@style/TextTitle" android:text="回一句，對方就安心" />
+        <TextView style="@style/TextCaption" android:text="點回報卡，選一句回覆。你和對方都看不到彼此是誰。" />
+        <TextView android:id="@+id/empty" style="@style/TextBody" android:layout_marginTop="16dp" android:text="目前沒有回報。" android:visibility="gone" />
+        <LinearLayout android:id="@+id/list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

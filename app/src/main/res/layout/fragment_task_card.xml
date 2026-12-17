@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout style="@style/Page">
+
+        <TextView android:id="@+id/place" style="@style/TextCaption" android:textSize="16sp" />
+        <TextView android:id="@+id/count" style="@style/TextTitle" android:textSize="32sp" />
+        <TextView style="@style/TextCaption" android:text="沒有網路也可以看。" />
+
+        <TextView style="@style/TextSection" android:text="要吃藥" />
+        <TextView android:id="@+id/noMeds" style="@style/TextBody" android:text="今天沒有要吃藥的狗。" android:visibility="gone" />
+        <LinearLayout android:id="@+id/meds" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+
+        <TextView style="@style/TextSection" android:text="不能同時放飯" />
+        <TextView android:id="@+id/noPairs" style="@style/TextBody" android:text="沒有要分開餵的狗。" android:visibility="gone" />
+        <LinearLayout android:id="@+id/pairs" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+
+        <TextView style="@style/TextSection" android:text="要注意" />
+        <TextView android:id="@+id/noNotes" style="@style/TextBody" android:text="沒有特別要注意的事。" android:visibility="gone" />
+        <LinearLayout android:id="@+id/notes" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

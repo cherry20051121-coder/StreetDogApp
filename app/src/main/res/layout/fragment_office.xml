@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout style="@style/Page">
+
+        <TextView style="@style/TextTitle" android:text="里長通知" />
+        <TextView style="@style/TextCaption" android:text="照顧者超過 72 小時沒回應的回報，會出現在這裡。" />
+        <TextView android:id="@+id/empty" style="@style/TextBody" android:layout_marginTop="12dp" android:text="目前沒有需要協助的回報。" android:visibility="gone" />
+        <LinearLayout android:id="@+id/notices" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+
+        <TextView style="@style/TextSection" android:text="紙本對照表" />
+        <TextView style="@style/TextBody" android:text="給不用智慧型手機的里民，內容和 App 相同，資料落差不超過 7 天。" />
+        <TextView android:id="@+id/paperStatus" style="@style/TextCaption" android:layout_marginTop="6dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/print" style="@style/BigButton" android:text="產生並列印 A4 對照表" />
+    </LinearLayout>
+</ScrollView>

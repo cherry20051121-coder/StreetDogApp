@@ -1,0 +1,15 @@
+<resources>
+    <color name="ink">#1C302E</color>
+    <color name="muted">#5D6F6C</color>
+    <color name="brand">#1F5F5B</color>
+    <color name="brand_light">#D5EAE6</color>
+    <color name="tag">#D9772B</color>
+    <color name="tag_light">#FBE6D3</color>
+    <color name="bg">#F4F6F4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="line">#DCE3E0</color>
+    <color name="level_ok">#2F8A5B</color>
+    <color name="level_warn">#B97F00</color>
+    <color name="level_danger">#C23B2B</color>
+    <color name="line_green">#06C755</color>
+</resources>
